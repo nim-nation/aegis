@@ -29,4 +29,4 @@ if grep -Eq 'stratus|vessel|siphon|breeze|anchor|helm|sigil|jot' "$tmp/dep.nif";
 fi
 
 echo "aegis-layering: ok"
-"$root/run-tests.sh"
+# Tests live in run-tests.sh, a separate CI job (test stage).

@@ -2,7 +2,7 @@
 # Authorization for Nimony: principals, roles, grants and decisions.
 # A leaf: std only. It never knows HTTP, SQL, sessions or tokens.
 version       = "0.1.0"
-author        = "aegis"
+author        = "nim-nation"
 description   = "Principals, roles, grants and composable decisions for Nimony"
 license       = "MIT"
 srcDir        = "src"
